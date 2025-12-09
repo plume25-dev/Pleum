@@ -2,15 +2,19 @@
 using namespace std;
 
 int main(){
-    int N;
-    int integer[N];
- 	int i = 1;
-    while(i==0){    
-        cout <<"Age of student: ";
-    	cin >>integer[i];
-    	i++;
+	int N=1;
+    int even=0;
+    int odd=0;
+    while(N != 0){    
+    	cout <<"Enter an integer: ";
+    	cin >>N;
+        if(N%2 != 0){
+            odd++;
+        }
+        if(N%2 ==0 && N>0){   
+        even++;
+        }
     }
-    
-    
-    return 0;
+    cout<<"#Even number = "<<even<<"\n";
+    cout<<"#Odd numbers = "<<odd;
 }
